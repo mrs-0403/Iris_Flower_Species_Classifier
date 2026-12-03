@@ -56,11 +56,6 @@ This project classifies iris flowers into three species — **Setosa**, **Versic
 
 > One class (Setosa) is linearly separable from the other two; Versicolor and Virginica overlap slightly.
 
-<p align="center">
-  <img src="" width="45%" alt="Class distribution">
-</p>
-
----
 
 ## 🔁 Project Workflow
 
@@ -133,30 +128,6 @@ Setosa (green) is isolated in every petal-based view. Versicolor (orange) and Vi
   <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/Confusion%20Metrix.png?raw=true" width="45%" alt="Confusion matrix">
 </p>
 
-### Cross-validated comparison (more reliable than a single split)
-
-A 30-sample test set is small, so a perfect score has a wide uncertainty band. To get a more trustworthy estimate, models were also compared with **10-fold stratified cross-validation**:
-
-| Model | Mean CV Accuracy | Std |
-|---|---|---|
-| Logistic Regression | 95.3% | ±5.2% |
-| Random Forest | 95.3% | ±5.2% |
-| SVM (RBF) | 96.0% | ±4.4% |
-| KNN (k=5) | 96.0% | ±5.3% |
-
-<p align="center">
-  <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/WhatsApp%20Image%202026-12-03%20at%2020.16.13.jpeg?raw=true" width="65%" alt="Model comparison">
-</p>
-
-All four models perform similarly at roughly **95–96%**, which is the realistic expectation for this dataset.
-
-### What drives the predictions?
-
-<p align="center">
-  <img src="images/08_feature_importance.png" width="90%" alt="Feature importance and coefficients">
-</p>
-
-Random Forest assigns about **86% of total importance to the two petal features** (petal length ≈ 0.44, petal width ≈ 0.42).
 
 ### Class separation in 2D (PCA)
 
