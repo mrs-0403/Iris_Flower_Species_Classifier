@@ -103,7 +103,7 @@ Setosa (green) is isolated in every petal-based view. Versicolor (orange) and Vi
 `PetalLengthCm` and `PetalWidthCm` are almost perfectly correlated (**r = 0.96**), and both correlate strongly with `SepalLengthCm` (r ≈ 0.82–0.87). `SepalWidthCm` is weakly and negatively correlated with the others.
 
 <p align="center">
-  <img src="images/04_correlation_heatmap.png" width="55%" alt="Correlation heatmap">
+  <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/Heatmap.png?raw=true" width="55%" alt="Correlation heatmap">
 </p>
 
 > ⚠️ The correlation matrix is computed on the pooled data. Within each species, correlations are weaker, so don't read the heatmap as proof that a feature is redundant for classification.
