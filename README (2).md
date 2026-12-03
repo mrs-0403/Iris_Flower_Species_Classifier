@@ -90,7 +90,7 @@ Petal measurements form clearly separated clusters, while sepal measurements ove
 Setosa (green) is isolated in every petal-based view. Versicolor (orange) and Virginica (red) overlap only at the boundary.
 
 <p align="center">
-  <img src="images/03_pairplot.png" width="85%" alt="Pairplot">
+  <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/WhatsApp%20Image%202026-12-03%20at%2020.16.14.jpeg?raw=true" width="85%" alt="Pairplot">
 </p>
 
 ### Spread per species
