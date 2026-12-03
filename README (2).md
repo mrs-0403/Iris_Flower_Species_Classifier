@@ -130,7 +130,7 @@ Setosa (green) is isolated in every petal-based view. Versicolor (orange) and Vi
 | Virginica | 1.00 | 1.00 | 1.00 | 11 |
 
 <p align="center">
-  <img src="images/06_confusion_matrix.png" width="45%" alt="Confusion matrix">
+  <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/Confusion%20Metrix.png?raw=true" width="45%" alt="Confusion matrix">
 </p>
 
 ### Cross-validated comparison (more reliable than a single split)
