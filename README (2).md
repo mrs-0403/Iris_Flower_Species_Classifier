@@ -77,10 +77,6 @@ flowchart LR
 ### Feature distributions by species
 Petal measurements form clearly separated clusters, while sepal measurements overlap considerably.
 
-<p align="center">
-  <img src="images/02_feature_distributions.png" width="85%" alt="Feature distributions">
-</p>
-
 ### Pairplot
 Setosa (green) is isolated in every petal-based view. Versicolor (orange) and Virginica (red) overlap only at the boundary.
 
