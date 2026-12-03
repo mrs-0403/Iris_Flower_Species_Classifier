@@ -84,12 +84,6 @@ Setosa (green) is isolated in every petal-based view. Versicolor (orange) and Vi
   <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/WhatsApp%20Image%202026-12-03%20at%2020.16.14.jpeg?raw=true" width="85%" alt="Pairplot">
 </p>
 
-### Spread per species
-
-<p align="center">
-  <img src="images/05_violin_plots.png" width="95%" alt="Violin plots">
-</p>
-
 ### Correlation analysis
 `PetalLengthCm` and `PetalWidthCm` are almost perfectly correlated (**r = 0.96**), and both correlate strongly with `SepalLengthCm` (r ≈ 0.82–0.87). `SepalWidthCm` is weakly and negatively correlated with the others.
 
