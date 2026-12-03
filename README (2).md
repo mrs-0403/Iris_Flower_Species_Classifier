@@ -57,7 +57,7 @@ This project classifies iris flowers into three species — **Setosa**, **Versic
 > One class (Setosa) is linearly separable from the other two; Versicolor and Virginica overlap slightly.
 
 <p align="center">
-  <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/WhatsApp%20Image%202026-12-03%20at%2020.16.13%20(1).jpeg?raw=true" width="45%" alt="Class distribution">
+  <img src="" width="45%" alt="Class distribution">
 </p>
 
 ---
@@ -163,7 +163,7 @@ Random Forest assigns about **86% of total importance to the two petal features*
 The first two principal components capture about **96% of the variance** and show the class structure clearly.
 
 <p align="center">
-  <img src="images/09_pca_decision_regions.png" width="65%" alt="PCA decision regions">
+  <img src="[images/09_pca_decision_regions.png](https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/WhatsApp%20Image%202026-12-03%20at%2020.16.13%20(1).jpeg?raw=true)" width="65%" alt="PCA decision regions">
 </p>
 
 ### Inference example
