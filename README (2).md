@@ -145,7 +145,7 @@ A 30-sample test set is small, so a perfect score has a wide uncertainty band. T
 | KNN (k=5) | 96.0% | ±5.3% |
 
 <p align="center">
-  <img src="images/07_model_comparison.png" width="65%" alt="Model comparison">
+  <img src="https://github.com/mrs-0403/Iris_Flower_Species_Classifier/blob/main/WhatsApp%20Image%202026-12-03%20at%2020.16.13.jpeg?raw=true" width="65%" alt="Model comparison">
 </p>
 
 All four models perform similarly at roughly **95–96%**, which is the realistic expectation for this dataset.
